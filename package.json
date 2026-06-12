@@ -1,0 +1,14 @@
+{
+  "name": "worldcup-2026-betting-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "verify": "node scripts/verify-app.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

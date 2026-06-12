@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>World Cup 2026 | Kèo lon</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">World Cup 2026</p>
+        <h1>Kèo lon 12 người</h1>
+      </div>
+      <div class="session-bar">
+        <span id="sync-pill" class="pill muted">Đồng bộ</span>
+        <span id="active-player" class="pill">Chưa đăng nhập</span>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <aside class="side-panel">
+        <section class="panel">
+          <h2>Đăng nhập</h2>
+          <div id="login-box" class="stack"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-title-row">
+            <h2>BXH</h2>
+            <span id="server-time" class="small-muted"></span>
+          </div>
+          <div id="leaderboard" class="leaderboard"></div>
+        </section>
+
+        <section class="panel">
+          <h2>Quản trị</h2>
+          <div id="admin-box" class="stack"></div>
+        </section>
+      </aside>
+
+      <section class="content-panel">
+        <div class="toolbar">
+          <label>
+            <span>Lọc</span>
+            <select id="filter">
+              <option value="all">Tất cả</option>
+              <option value="open">Đang mở</option>
+              <option value="locked">Đã khóa</option>
+              <option value="scored">Có kết quả</option>
+              <option value="mine">Trận của tôi</option>
+            </select>
+          </label>
+          <label class="search-field">
+            <span>Tìm</span>
+            <input id="search" type="search" placeholder="Đội bóng, bảng, địa điểm" />
+          </label>
+          <button id="refresh" type="button">Cập nhật</button>
+        </div>
+
+        <div id="notice" class="notice" hidden></div>
+        <div id="match-list" class="match-list"></div>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
